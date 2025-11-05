@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flight Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="tarea4.css">
+</head>
+<body>
+    
+    <aside class="sidebar">
+        <div class="profile">
+            <div class="profile-img">
+                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Alex Johnson">
+            </div>
+            <h3>ALEX JOHNSON</h3>
+            <p>alex.johnson@gmail.com</p>
+        </div>
+
+        <nav>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#" class="nav-link active">
+                        <i class="fas fa-tachometer-alt"></i> DASHBOARD
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fas fa-plane"></i> FLIGHTS
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fas fa-wallet"></i> WALLET
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fas fa-chart-bar"></i> REPORTS
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fas fa-bar-chart"></i> STATISTICS
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fas fa-cog"></i> SETTINGS
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="active-users">
+            <h4>Active Users</h4>
+            <div class="users-list">
+                <div class="user-avatar">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="User 1">
+                </div>
+                <div class="user-avatar">
+                    <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="User 2">
+                </div>
+                <div class="user-avatar">
+                    <img src="https://randomuser.me/api/portraits/women/46.jpg" alt="User 3">
+                </div>
+                <div class="user-avatar">
+                    <img src="https://randomuser.me/api/portraits/men/47.jpg" alt="User 4">
+                </div>
+                <div class="users-count">+79</div>
+            </div>
+        </div>
+    </aside>
+
+    
+    <main class="main-content">
+        <div class="page-header">
+            <h1 class="page-title">Flight Dashboard</h1>
+            <p class="page-subtitle">Monitor your flight operations in real-time</p>
+        </div>
+
+        
+        <div class="stats-cards">
+            <div class="stat-card">
+                <div class="plane-icon">
+                    <img src="https://media.istockphoto.com/id/1414160809/es/vector/icono-de-avi%C3%B3n-pictograma-de-vuelo-de-avi%C3%B3n-transporte-s%C3%ADmbolo-de-viaje.jpg?s=612x612&w=0&k=20&c=aaX-F7oeZ6_S-7e_JTOaojhhmY4yLLko_JdwGLUZJMQ=" alt="Boeing 787">
+                </div>
+                <div class="stat-info">
+                    <h3>Boeing 787</h3>
+                    <div class="value">5,548</div>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="plane-icon">
+                    <img src="https://media.istockphoto.com/id/1414160809/es/vector/icono-de-avi%C3%B3n-pictograma-de-vuelo-de-avi%C3%B3n-transporte-s%C3%ADmbolo-de-viaje.jpg?s=612x612&w=0&k=20&c=aaX-F7oeZ6_S-7e_JTOaojhhmY4yLLko_JdwGLUZJMQ=" alt="Airbus 811">
+                </div>
+                <div class="stat-info">
+                    <h3>Airbus 811</h3>
+                    <div class="value">5,620</div>
+                </div>
+            </div>
+
+            <div class="stat-card total-flights">
+                <div class="plane-icon">
+                    <img src="https://us.123rf.com/450wm/metelsky/metelsky1911/metelsky191100066/134128445-plane-routes-over-world-map-with-markers-or-map-pointers-travel-by-airplane-concept-flight-path.jpg" alt="Total Flights">
+                </div>
+                <div class="stat-info">
+                    <h3>Total Flights</h3>
+                    <div class="value">850</div>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="overview">
+            
+            <div class="card">
+                <div class="card-header">
+                    <div>
+                        <div class="card-title">Last Trips</div>
+                        <div class="card-subtitle">Overview of latest month</div>
+                    </div>
+                </div>
+
+                <div class="trip-item">
+                    <div class="trip-avatar">
+                        <img src="https://randomuser.me/api/portraits/men/68.jpg" alt="Jake Doe">
+                    </div>
+                    <div class="trip-info">
+                        <div class="trip-name">Jake Doe</div>
+                        <div class="trip-email">jake.doe@gmail.com</div>
+                    </div>
+                    <div class="trip-airline">Qatar</div>
+                    <div class="trip-details">
+                        <div class="trip-members">3</div>
+                        <div class="trip-price">$54k</div>
+                    </div>
+                </div>
+
+                <div class="trip-item">
+                    <div class="trip-avatar">
+                        <img src="https://randomuser.me/api/portraits/men/72.jpg" alt="Martin Lohes">
+                    </div>
+                    <div class="trip-info">
+                        <div class="trip-name">Martin Lohes</div>
+                        <div class="trip-email">martin.lohes@gmail.com</div>
+                    </div>
+                    <div class="trip-airline">Emirates</div>
+                    <div class="trip-details">
+                        <div class="trip-members">2</div>
+                        <div class="trip-price">$8k</div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-title">Statistics</div>
+                </div>
+                <div class="chart-container">
+                    <canvas id="barChart"></canvas>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="charts">
+            
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-title">Flights Share</div>
+                </div>
+                <div class="chart-container">
+                    <canvas id="donutChart"></canvas>
+                </div>
+            </div>
+
+            
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-title">Flights Schedule</div>
+                </div>
+                <div class="chart-container">
+                    <canvas id="lineChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="tarea4.js"></script>
+</body>
+</html>
